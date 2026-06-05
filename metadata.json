@@ -1,0 +1,7 @@
+{
+  "name": "Maikin Barber",
+  "description": "A luxury grooming experience for the modern gentleman, featuring AI-powered style consultations and easy booking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
